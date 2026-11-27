@@ -1,1 +1,19 @@
-https://raw.githubusercontent.com/ansadkayarkatte-creator/Nexora-token-/refs/heads/main/B22B4588-9362-4AED-ACD3-7C64FDB3622F.png
+{
+"name": "Nexora Token List",
+"timestamp": "2026-11-27T21:51:00.000Z",
+"version": {
+"major": 1,
+"minor": 0,
+"patch": 0
+},
+"tokens": [
+{
+"name": "Nexora",
+"symbol": "NXR",
+"decimals": 18,
+"chainId": 56,
+"address": "0xf514428495079BAa63CA0e2d7D278Bdb8A5E3B3d",
+"logoURI": "https://raw.githubusercontent.com/ansadkayarkatte-creator/Nexora-token-/refs/heads/main/B22B4588-9362-4AED-ACD3-7C64FDB3622F.png"
+}
+]
+}
